@@ -33,3 +33,10 @@ Juego para la fachada de Medialab-Prado para el día 5 de octubre durante la jor
 **Participantes:** @gonzalofdz, @zenvoid
 
 **Estado:** En planificación, no empezado
+
+
+## ZeroExp
+
+Proyectos de creación de videojuegos más ambiciones que los que podemos hacer en las sesiones presenciales de codeAttack. Requieren una cierta dedicación constante, al menos 20 minutos diarios.
+
+**Estado:** Actualmente en pausa, varios proyectos en curso
