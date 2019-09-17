@@ -27,7 +27,9 @@ Juego para la fachada de Medialab-Prado para el día 5 de octubre durante la jor
 
 Coordinación y preparación del evento del día 5 de octubre 2019.
 
-**Participantes:** @gtallon, @sushiman
+**Participantes:** @carlesgutierrez, @gtallon, @sushiman
+
+@carlesgutierrez está con las cajas para el taller de Pong y lo que requiera uso del Fablab
 
 **Estado:** Activo
 
