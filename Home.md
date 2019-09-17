@@ -20,10 +20,7 @@ Juego para la fachada de Medialab-Prado para el día 5 de octubre durante la jor
 
 **Fecha de finalización del proyecto:** 5 de octubre 2019
 
-| Tareas | Participantes
-| ------ | -------------
-| Mandos de juego | @carlesgutierrez
-| Pruebas finales en la fachada | @carlesgutierrez, @zenvoid
+**Tareas en curso:** Mandos de juego, pruebas finales en la fachada
 
 
 ## Preparación de AtariMAD
