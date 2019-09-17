@@ -18,7 +18,7 @@ Juego para la fachada de Medialab-Prado para el día 5 de octubre durante la jor
 
 **Estado:** Activo, en fase de desarrollo
 
-**Fecha de finalización del proyecto:** 5 de Octubre 2019
+**Fecha de finalización del proyecto:** 5 de octubre 2019
 
 | Tarea en curso | Participantes
 | -------------- | -------------
@@ -26,7 +26,18 @@ Juego para la fachada de Medialab-Prado para el día 5 de octubre durante la jor
 | Pruebas finales en la fachada | @carlesgutierrez, @zenvoid
 
 
+## Preparación de AtariMAD
+
+Coordinación y preparación del evento del día 5 de octubre 2019.
+
+**Participantes:** @gtallon, @sushiman
+
+**Estado:** Activo
+
+
 ## Música y efectos de sonido DIY
+
+Talleres para apender a manejar software de edición de sonido a nivel básico, crear sonidos para videojuegos, utilizar los bancos de instrumentos MIDI del proyecto FreePats y componer melodías sencillas. Todo con software libre.
 
 **Coordinado por:** @zenvoid
 
