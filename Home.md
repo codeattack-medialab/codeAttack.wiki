@@ -16,9 +16,9 @@ Juego para la fachada de Medialab-Prado para el día 5 de octubre durante la jor
 
 **Participantes:** @carlesgutierrez, @rubendesanjuan, @zenvoid
 
-**Fecha de finalización del proyecto:** 5 de Octubre 2019
-
 **Estado:** Activo, en fase de desarrollo
+
+**Fecha de finalización del proyecto:** 5 de Octubre 2019
 
 | Tarea en curso | Participantes
 | -------------- | -------------
