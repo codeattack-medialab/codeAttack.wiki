@@ -40,7 +40,7 @@ Talleres para apender a manejar software de edición de sonido a nivel básico, 
 
 **Coordinado por:** @zenvoid
 
-**Participantes:** @gonzalofdz, @zenvoid
+**Participantes:** @gonzalofdz, @zenvoid, @begargo(+2)
 
 **Estado:** En planificación, no empezado
 
