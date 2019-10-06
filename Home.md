@@ -16,11 +16,9 @@ Juego para la fachada de Medialab-Prado para el día 5 de octubre durante la jor
 
 **Participantes:** @carlesgutierrez, @rubendesanjuan, @zenvoid
 
-**Estado:** Activo
+**Estado:** Finalizado. Se puede retomar ocasionalmente para solucionar los bugs que hemos encontrado.
 
 **Fecha de finalización del proyecto:** 5 de octubre 2019
-
-**Tareas en curso:** Mandos de juego, pruebas finales en la fachada
 
 
 ## Preparación de AtariMAD
@@ -31,7 +29,7 @@ Coordinación y preparación del evento del día 5 de octubre 2019.
 
 @carlesgutierrez está con las cajas para el taller de Pong y lo que requiera uso del Fablab
 
-**Estado:** Activo
+**Estado:** Finalizado
 
 
 ## Música y efectos de sonido DIY
