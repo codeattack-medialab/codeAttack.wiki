@@ -9,7 +9,7 @@ Línea de trabajo de introducción para conocer codeAttack, ganar experiencia co
 
 **Estado:** Activo
 
-## Modificar el Core de Godot
+## Crear módulos de C++ para Godot con GDNative
 
 Línea de trabajo sobre compilación y librerias externas para GODOT. Modificar/recompilar Godot con nuevas funcionalidades o simplemente actualizarse a las .
 
