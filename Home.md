@@ -36,7 +36,7 @@ Talleres para apender a manejar software de edición de sonido a nivel básico, 
 
 **Participantes:** @gonzalofdz, @zenvoid, @begargo(+2), @rubendesanjuan
 
-**Estado:** En planificación, no empezado
+**Estado:** En planificación, para empezar el 17 de octubre
 
 
 ## ZeroExp
