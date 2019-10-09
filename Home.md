@@ -21,17 +21,6 @@ Juego para la fachada de Medialab-Prado para el día 5 de octubre durante la jor
 **Fecha de finalización del proyecto:** 5 de octubre 2019
 
 
-## Preparación de AtariMAD
-
-Coordinación y preparación del evento del día 5 de octubre 2019.
-
-**Participantes:** @carlesgutierrez, @gtallon, @sushiman
-
-@carlesgutierrez está con las cajas para el taller de Pong y lo que requiera uso del Fablab
-
-**Estado:** Finalizado
-
-
 ## Música y efectos de sonido DIY
 
 Talleres para apender a manejar software de edición de sonido a nivel básico, crear sonidos para videojuegos, utilizar los bancos de instrumentos MIDI del proyecto FreePats y componer melodías sencillas. Todo con software libre.
