@@ -9,6 +9,13 @@ Línea de trabajo de introducción para conocer codeAttack, ganar experiencia co
 
 **Estado:** Activo
 
+## Modificar el Core de Godot
+
+Línea de trabajo sobre compilación y librerias externas para GODOT. Modificar/recompilar Godot con nuevas funcionalidades o simplemente actualizarse a las .
+
+**Participantes:** @carlesgutierrez @zenvoid @jgsogo
+
+**Estado:** Pendiente de aprobación
 
 ## MadPong
 
