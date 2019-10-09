@@ -39,7 +39,7 @@ Talleres para apender a manejar software de edición de sonido a nivel básico, 
 **Estado:** En planificación, para empezar el 17 de octubre
 
 
-## ZeroExp
+## Zero Exp
 
 Proyectos de creación de videojuegos más elaborados que los que podemos hacer en las sesiones presenciales de codeAttack. Requieren una cierta dedicación constante, al menos 20 minutos diarios.
 
