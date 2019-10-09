@@ -43,4 +43,8 @@ Talleres para apender a manejar software de edición de sonido a nivel básico, 
 
 Proyectos de creación de videojuegos más elaborados que los que podemos hacer en las sesiones presenciales de codeAttack. Requieren una cierta dedicación constante, al menos 20 minutos diarios.
 
-**Estado:** Actualmente en pausa, varios proyectos en curso
+**Participantes:** @rubendesanjuan
+
+**Estado:** En curso, en proceso de realización de [Bao (nombre no definitivo)](https://github.com/codeattack-medialab/Mancala/wiki).
+
+
