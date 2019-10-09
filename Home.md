@@ -11,7 +11,7 @@ Línea de trabajo de introducción para conocer codeAttack, ganar experiencia co
 
 ## Crear módulos de C++ para Godot con GDNative
 
-Línea de trabajo sobre compilación y librerias externas para GODOT. Modificar/recompilar Godot con nuevas funcionalidades o simplemente actualizarse a las .
+Línea de trabajo sobre compilación y librerias externas para GODOT. Modificar/recompilar Godot.
 
 **Participantes:** @carlesgutierrez @zenvoid @jgsogo
 
