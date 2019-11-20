@@ -9,6 +9,12 @@ Línea de trabajo de introducción para conocer codeAttack, ganar experiencia co
 
 **Estado:** Activo
 
+**Próximas actividades**
+
+* Repaso de los scripts para mover un KinematicBody. @zenvoid
+* Cómo crear y utilizar Tilesets para escenarios de juegos 2D. @begargo @zenvoid
+
+
 ## Crear módulos de C++ para Godot con GDNative
 
 Línea de trabajo sobre compilación y librerias externas para GODOT. Modificar/recompilar Godot.
@@ -17,15 +23,14 @@ Línea de trabajo sobre compilación y librerias externas para GODOT. Modificar/
 
 **Estado:** Pendiente de aprobación
 
+
 ## MadPong
 
-Juego para la fachada de Medialab-Prado para el día 5 de octubre durante la jornada AtariMAD.
+Juego para la fachada de Medialab-Prado para el día 5 de octubre durante la jornada AtariMAD. Se volverá a utilizar el sábado 14 de diciembre.
 
 **Participantes:** @carlesgutierrez, @rubendesanjuan, @zenvoid
 
-**Estado:** Finalizado. Se puede retomar ocasionalmente para solucionar los bugs que hemos encontrado.
-
-**Fecha de finalización del proyecto:** 5 de octubre 2019
+**Estado:** Finalizado. Pendiente de solucionar los bugs que hemos encontrado para utilizarlo en la jornada de Medialab "Un año en un día".
 
 
 ## Música y efectos de sonido DIY
