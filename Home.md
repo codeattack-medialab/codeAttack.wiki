@@ -5,13 +5,13 @@
 
 Línea de trabajo de introducción para conocer codeAttack, ganar experiencia con Godot, hacer proyectos muy sencillos y aprender en general. Es una línea de trabajo permanente y tiene una función didáctica muy importante para el funcionamiento del grupo.
 
-**Participantes:** @begargo(+2), @gonzalofdz, @zenvoid
+**Participantes:** @begargo(+2) @gonzalofdz @zenvoid
 
 **Estado:** Activo
 
 **Próximas actividades**
 
-* 2019-11-21: Repaso de los scripts para mover un KinematicBody
+* 2019-11-21 Repaso de los scripts para mover un KinematicBody
 * Cómo crear y utilizar Tilesets para escenarios de juegos 2D
 * Luces en juegos 2D
 * Fondo con scroll parallax
@@ -23,20 +23,20 @@ Talleres para apender a manejar software de edición de sonido a nivel básico, 
 
 **Coordinado por:** @zenvoid
 
-**Participantes:** @gonzalofdz, @zenvoid, @begargo(+2), @rubendesanjuan
+**Participantes:** @gonzalofdz @zenvoid @begargo(+2) @rubendesanjuan
 
 **Estado:** Activo
 
 **Próximas actividades**
 
-* 2019-11-21: Breve resumen de Audacity e instrucciones para manejar sonido en Godot
+* 2019-11-21 Breve resumen de Audacity e instrucciones para manejar sonido en Godot
 
 
 ## MadPong
 
 Juego para la fachada de Medialab-Prado para el día 5 de octubre durante la jornada AtariMAD. Se volverá a utilizar el sábado 14 de diciembre.
 
-**Participantes:** @carlesgutierrez, @rubendesanjuan, @zenvoid
+**Participantes:** @carlesgutierrez @rubendesanjuan @zenvoid
 
 **Estado:** Finalizado. Pendiente de solucionar los bugs que hemos encontrado para utilizarlo en la jornada de Medialab "Un año en un día".
 
