@@ -11,26 +11,10 @@ Línea de trabajo de introducción para conocer codeAttack, ganar experiencia co
 
 **Próximas actividades**
 
-* Repaso de los scripts para mover un KinematicBody. @zenvoid
-* Cómo crear y utilizar Tilesets para escenarios de juegos 2D. @begargo @zenvoid
-
-
-## Crear módulos de C++ para Godot con GDNative
-
-Línea de trabajo sobre compilación y librerias externas para GODOT. Modificar/recompilar Godot.
-
-**Participantes:** @carlesgutierrez @zenvoid @jgsogo
-
-**Estado:** Pendiente de aprobación
-
-
-## MadPong
-
-Juego para la fachada de Medialab-Prado para el día 5 de octubre durante la jornada AtariMAD. Se volverá a utilizar el sábado 14 de diciembre.
-
-**Participantes:** @carlesgutierrez, @rubendesanjuan, @zenvoid
-
-**Estado:** Finalizado. Pendiente de solucionar los bugs que hemos encontrado para utilizarlo en la jornada de Medialab "Un año en un día".
+* 2019-11-21: Repaso de los scripts para mover un KinematicBody
+* Cómo crear y utilizar Tilesets para escenarios de juegos 2D
+* Luces en juegos 2D
+* Fondo con scroll parallax
 
 
 ## Música y efectos de sonido DIY
@@ -42,6 +26,40 @@ Talleres para apender a manejar software de edición de sonido a nivel básico, 
 **Participantes:** @gonzalofdz, @zenvoid, @begargo(+2), @rubendesanjuan
 
 **Estado:** Activo
+
+**Próximas actividades**
+
+* 2019-11-21: Breve resumen de Audacity e instrucciones para manejar sonido en Godot
+
+
+## MadPong
+
+Juego para la fachada de Medialab-Prado para el día 5 de octubre durante la jornada AtariMAD. Se volverá a utilizar el sábado 14 de diciembre.
+
+**Participantes:** @carlesgutierrez, @rubendesanjuan, @zenvoid
+
+**Estado:** Finalizado. Pendiente de solucionar los bugs que hemos encontrado para utilizarlo en la jornada de Medialab "Un año en un día".
+
+
+## Jornada arcade
+
+Tarde de codeAttack dedicada a los juegos arcade, para conocerlos mejor y divertirnos jugando.
+
+* Proyectaremos un video de unos conocidos desarrolladores de videojuegos de estilo arcade, donde explican las características de estos juegos y la clave de su éxito.
+* Recordaremos juegos que nos gustaron, estudiaremos sus mecánicas y funcionamiento. Jugaremos en directo con juegos de estilo arcade nuevos y clásicos.
+
+**Coordinado por:** @zenvoid
+
+**Estado:** En preparación.
+
+
+## Crear módulos de C++ para Godot con GDNative
+
+Línea de trabajo sobre compilación y librerias externas para GODOT. Modificar/recompilar Godot.
+
+**Participantes:** @carlesgutierrez @zenvoid @jgsogo
+
+**Estado:** Pendiente de aprobación
 
 
 ## Zero Exp
