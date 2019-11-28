@@ -11,7 +11,6 @@ Línea de trabajo de introducción para conocer codeAttack, ganar experiencia co
 
 **Próximas actividades**
 
-* 2019-11-21 Repaso de los scripts para mover un KinematicBody
 * Cómo crear y utilizar Tilesets para escenarios de juegos 2D
 * Luces en juegos 2D
 * Fondo con scroll parallax
@@ -29,7 +28,7 @@ Talleres para apender a manejar software de edición de sonido a nivel básico, 
 
 **Próximas actividades**
 
-* 2019-11-21 Breve resumen de Audacity e instrucciones para manejar sonido en Godot
+* Bancos de sonido, Hydrogen Drum Machine
 
 
 ## MadPong
