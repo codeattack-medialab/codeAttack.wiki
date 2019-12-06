@@ -11,9 +11,7 @@ Línea de trabajo de introducción para conocer codeAttack, ganar experiencia co
 
 **Próximas actividades**
 
-* Cómo crear y utilizar Tilesets para escenarios de juegos 2D
 * Luces en juegos 2D
-* Fondo con scroll parallax
 
 
 ## Música y efectos de sonido DIY
@@ -28,7 +26,7 @@ Talleres para apender a manejar software de edición de sonido a nivel básico, 
 
 **Próximas actividades**
 
-* Bancos de sonido, Hydrogen Drum Machine
+* MIDI, bancos de sonido, Hydrogen Drum Machine
 
 
 ## MadPong
@@ -42,7 +40,7 @@ Juego para la fachada de Medialab-Prado para el día 5 de octubre durante la jor
 
 ## Jornada arcade
 
-Tarde de codeAttack dedicada a los juegos arcade, para conocerlos mejor y divertirnos jugando.
+Tarde de codeAttack dedicada a los juegos arcade, para conocerlos mejor y divertirnos jugando. Fecha propuesta: 2019-12-26.
 
 * Proyectaremos un video de unos conocidos desarrolladores de videojuegos de estilo arcade, donde explican las características de estos juegos y la clave de su éxito.
 * Recordaremos juegos que nos gustaron, estudiaremos sus mecánicas y funcionamiento. Jugaremos en directo con juegos de estilo arcade nuevos y clásicos.
