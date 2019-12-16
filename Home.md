@@ -14,7 +14,7 @@ Línea de trabajo de introducción para conocer codeAttack, ganar experiencia co
 * Luces en juegos 2D
 
 
-## Música y efectos de sonido DIY
+## Música y efectos de sonido
 
 Talleres para apender a manejar software de edición de sonido a nivel básico, crear sonidos para videojuegos, utilizar los bancos de instrumentos MIDI del proyecto FreePats y componer melodías sencillas. Todo con software libre.
 
@@ -26,7 +26,7 @@ Talleres para apender a manejar software de edición de sonido a nivel básico, 
 
 **Próximas actividades**
 
-* MIDI, bancos de sonido, Hydrogen Drum Machine
+* MIDI, bancos de sonido, Hydrogen Drum Machine. Fecha propuesta: 2019-12-19.
 
 
 ## MadPong
