@@ -31,11 +31,11 @@ Talleres para apender a manejar software de edición de sonido a nivel básico, 
 
 ## MadPong
 
-Juego para la fachada de Medialab-Prado para el día 5 de octubre durante la jornada AtariMAD. Se volverá a utilizar el sábado 14 de diciembre.
+Juego para la fachada de Medialab-Prado para el día 5 de octubre durante la jornada AtariMAD. Se ha reutilizado el sábado 14 de diciembre en la jornada "Un año en un día".
 
 **Participantes:** @carlesgutierrez @rubendesanjuan @zenvoid
 
-**Estado:** Finalizado. Pendiente de solucionar los bugs que hemos encontrado para utilizarlo en la jornada de Medialab "Un año en un día".
+**Estado:** Finalizado.
 
 
 ## Jornada arcade
