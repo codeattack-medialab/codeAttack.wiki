@@ -34,18 +34,6 @@ Juego para la fachada de Medialab-Prado para el día 5 de octubre durante la jor
 **Estado:** Finalizado.
 
 
-## Jornada arcade
-
-Tarde de codeAttack dedicada a los juegos arcade, para conocerlos mejor y divertirnos jugando. Fecha propuesta: 2019-12-26.
-
-* Proyectaremos un video de unos conocidos desarrolladores de videojuegos de estilo arcade, donde explican las características de estos juegos y la clave de su éxito.
-* Recordaremos juegos que nos gustaron, estudiaremos sus mecánicas y funcionamiento. Jugaremos en directo con juegos de estilo arcade nuevos y clásicos.
-
-**Coordinado por:** @zenvoid
-
-**Estado:** En preparación.
-
-
 ## Crear módulos de C++ para Godot con GDNative
 
 Línea de trabajo sobre compilación y librerias externas para GODOT. Modificar/recompilar Godot.
