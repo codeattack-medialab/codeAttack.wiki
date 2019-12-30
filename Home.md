@@ -25,15 +25,6 @@ Talleres para apender a manejar software de edición de sonido a nivel básico, 
 **Estado:** En pausa
 
 
-## MadPong
-
-Juego para la fachada de Medialab-Prado para el día 5 de octubre durante la jornada AtariMAD. Se ha reutilizado el sábado 14 de diciembre en la jornada "Un año en un día".
-
-**Participantes:** @carlesgutierrez @rubendesanjuan @zenvoid
-
-**Estado:** Finalizado.
-
-
 ## Crear módulos de C++ para Godot con GDNative
 
 Línea de trabajo sobre compilación y librerias externas para GODOT. Modificar/recompilar Godot.
