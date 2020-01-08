@@ -11,6 +11,8 @@ Línea de trabajo de introducción para conocer codeAttack, ganar experiencia co
 
 **Próximas actividades**
 
+* Singletons, cambio entre escenas
+* Efectos de partículas
 * Luces en juegos 2D
 
 
