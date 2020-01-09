@@ -27,6 +27,15 @@ Talleres para apender a manejar software de edición de sonido a nivel básico, 
 **Estado:** En pausa
 
 
+## Juego para próximo evento de informática clásica
+
+Proyecto de creación de un videojuego para la fachada de Medialab-Prado, que se utilizará durante un evento de videojuegos e informática clásica en preparación. Temática de videojuego 8 bit, posiblemente tomando "prestados" sprites o referencias a juegos de los 80.
+
+**Participantes:** @zenvoid
+
+**Estado:** Pendiente de confirmar, depende de que Medialab-Prado sea el lugar definitivo para realizar el evento.
+
+
 ## Crear módulos de C++ para Godot con GDNative
 
 Línea de trabajo sobre compilación y librerias externas para GODOT. Modificar/recompilar Godot.
