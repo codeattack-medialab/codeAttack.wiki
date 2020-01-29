@@ -27,6 +27,10 @@ Talleres para apender a manejar software de edición de sonido a nivel básico, 
 
 **Estado:** En pausa
 
+**Próximas actividades:**
+
+* Crear bucles de percusión y ritmos
+
 
 ## Juego para próximo evento de informática clásica
 
