@@ -11,9 +11,10 @@ Línea de trabajo de introducción para conocer codeAttack, ganar experiencia co
 
 **Próximas actividades**
 
-* Singletons, cambio entre escenas
+* Repaso a conceptos básicos de programación en GDScript
 * Efectos de partículas
 * Luces en juegos 2D
+* Singletons, cambio entre escenas
 
 
 ## Música y efectos de sonido
