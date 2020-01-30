@@ -15,7 +15,7 @@ Línea de trabajo de introducción para conocer codeAttack, ganar experiencia co
 * Efectos de partículas
 * Luces en juegos 2D
 * Singletons, cambio entre escenas
-
+* Tutoriales Pixel Art
 
 ## Música y efectos de sonido
 
@@ -37,7 +37,7 @@ Talleres para apender a manejar software de edición de sonido a nivel básico, 
 
 Proyecto de creación de un videojuego para la fachada de Medialab-Prado, que se utilizará durante un evento de videojuegos e informática clásica en preparación. Temática de videojuego 8 bit, posiblemente tomando "prestados" sprites o referencias a juegos de los 80.
 
-**Participantes:** @zenvoid, @40detectives, @rubendesanjuan
+**Participantes:** @zenvoid, @40detectives, @rubendesanjuan, @begargo
 
 **Estado:** Pendiente de confirmar, depende de que Medialab-Prado sea el lugar definitivo para realizar el evento.
 
