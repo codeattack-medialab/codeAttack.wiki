@@ -16,6 +16,7 @@ Línea de trabajo de introducción para conocer codeAttack, ganar experiencia co
 * Luces en juegos 2D
 * Singletons, cambio entre escenas
 * Tutoriales Pixel Art
+* Exportar juegos para Android, cómo utilizar la pantalla tácil y acelerómetro
 
 ## Música y efectos de sonido
 
