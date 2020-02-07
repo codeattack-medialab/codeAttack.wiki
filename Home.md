@@ -34,13 +34,13 @@ Talleres para apender a manejar software de edición de sonido a nivel básico, 
 * Síntesis de sonido, conceptos básicos
 
 
-## Juego para próximo evento de informática clásica
+## Juego para Retro Madrid 2020
 
 Proyecto de creación de un videojuego para la fachada de Medialab-Prado, que se utilizará durante un evento de videojuegos e informática clásica en preparación. Temática de videojuego 8 bit, posiblemente tomando "prestados" sprites o referencias a juegos de los 80.
 
 **Participantes:** @zenvoid, @40detectives, @rubendesanjuan, @begargo
 
-**Estado:** Pendiente de confirmar, depende de que Medialab-Prado sea el lugar definitivo para realizar el evento.
+**Estado:** En planificación y evaluación de ideas.
 
 
 ## Crear módulos de C++ para Godot con GDNative
